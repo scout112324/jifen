@@ -53,15 +53,11 @@
 	"mp-weixin": {
 		"appid": "wxc1249a69a977e112",
 		"setting": {
-			"urlCheck": false
+			"urlCheck": false,
+			"minified": true,
+			"uglifyFileName": true
 		},
 		"usingComponents": true,
-		// 小程序定位配置
-		"permission": {
-			"scope.userLocation": {
-				"desc": "你的位置信息将用于小程序位置接口的效果展示"
-			}
-		},
 		"requiredPrivateInfos": ["getLocation", "chooseLocation"]
 	},
 	"mp-alipay": {
