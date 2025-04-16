@@ -23,14 +23,11 @@
 								longitude: res.longitude
 							}
 							getArea(option).then(res => {
-								if (res.statusCode === 200) {
-									uni.setStorageSync('province', res.data.result
-										.addressComponent.province);
-									uni.setStorageSync('district', res.data.result
-										.addressComponent.district);
+								if (res.statusCode === 200 && res.data && res.data.result && res.data.result.addressComponent) {
+									uni.setStorageSync('province', res.data.result.addressComponent.province);
+									uni.setStorageSync('district', res.data.result.addressComponent.district);
 
-									let addressComponent = res.data.result
-										.addressComponent;
+									let addressComponent = res.data.result.addressComponent;
 									store.commit('SET_PROVINCE', addressComponent.province);
 									store.commit('SET_DISTRICT', addressComponent.district);
 									let defaultAreas = [{
@@ -43,7 +40,11 @@
 										}
 									];
 									store.commit('SET_DEFAULTAREAS', defaultAreas);
+								} else {
+									console.log('获取地理位置信息失败');
 								}
+							}).catch(err => {
+								console.log('获取地理位置信息失败:', err);
 							})
 						},
 						fail(e) {

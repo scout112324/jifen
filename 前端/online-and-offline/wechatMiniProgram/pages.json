@@ -7,7 +7,6 @@
 		"selectedColor": "#232624",
 		"borderStyle": "black",
 		"backgroundColor": "#ffffff",
-		"fontSize": "20rpx",
 		"list": [{
 				"pagePath": "pages/index/index",
 				"text": "首页",
