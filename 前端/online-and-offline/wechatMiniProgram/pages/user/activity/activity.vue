@@ -213,15 +213,15 @@
 		.tabs {
 			background-color: #ffffff;
 
-			::v-deep .u-tabs__wrapper__nav {
+			/deep/ .u-tabs__wrapper__nav {
 				justify-content: space-around;
 			}
 
-			::v-deep .u-tabs__wrapper__nav__line {
+			/deep/ .u-tabs__wrapper__nav__line {
 				left: 0;
 			}
 
-			::v-deep .u-tabs__wrapper__nav__item {
+			/deep/ .u-tabs__wrapper__nav__item {
 				flex: 1;
 			}
 
