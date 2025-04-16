@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lion.system.mapper.AppModuleUnusedMapper">
+    <select id="getStarList" resultType="com.lion.system.domain.AppModuleUnused">
+        SELECT amj.* FROM app_module_unused amj
+        left join app_star ass on ass.module_id = amj.id
+        WHERE 1 = 1
+        <if test="userId != null">
+            AND ass.user_id = #{userId}
+        </if>
+        <if test="type != null">
+            AND ass.type = #{type}
+        </if>
+        ORDER BY ass.create_time desc
+    </select>
+
+    <select id="getSupportList" resultType="com.lion.system.domain.AppModuleUnused">
+        SELECT amj.* FROM app_module_unused amj
+        left join app_support ass on ass.module_id = amj.id
+        WHERE 1 = 1
+        <if test="userId != null">
+            AND ass.user_id = #{userId}
+        </if>
+        <if test="type != null">
+            AND ass.type = #{type}
+        </if>
+        ORDER BY ass.create_time desc
+    </select>
+</mapper>

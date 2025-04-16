@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lion.system.mapper.AppOrderMapper">
+
+    <select id="list" resultType="com.lion.system.domain.AppOrder">
+        SELECT ao.*,au.nickname,au.photo,amu.content,amu.user_id as saleid FROM app_order ao
+        left join app_user au on ao.user_id = au.id
+        left join app_module_unused amu on ao.unused_id = amu.id
+        where 1 = 1 AND ao.pay_status != 0
+        <if test="buyId != null">
+            AND ao.user_id = #{buyId}
+        </if>
+        <if test="saleId != null">
+            AND amu.user_id = #{saleId}
+        </if>
+        <if test="name != null and name != ''">
+            AND amu.content like concat('%', #{name}, '%')
+        </if>
+        ORDER BY ao.create_time desc
+    </select>
+
+    <select id="orderList" resultType="com.lion.system.domain.AppModuleUnused">
+        SELECT amu.id,amu.content,amu.phone,amu.picture,
+        amu.place,amu.user_id,amu.price,amu.sale_type,amu.`status`,
+        ao.create_time,ao.pay_status,ao.order_id as orderId,ao.button_status
+        FROM app_order ao
+        left join app_module_unused amu on amu.id = ao.unused_id
+        where 1 = 1
+        <if test="userId != null">
+            AND ao.user_id = #{userId}
+        </if>
+        <if test="type == 1">
+            AND ao.pay_status = 0
+        </if>
+        <if test="type == 2">
+            AND ao.pay_status = 1
+        </if>
+        <if test="type == 4">
+            AND ao.pay_status = 2
+        </if>
+        <if test="type == 5">
+            AND ao.pay_status = 3
+        </if>
+        <if test="type == 6">
+            AND ao.pay_status = 4
+        </if>
+        <if test="search != null and search != ''">
+            AND amu.content like concat('%', #{search}, '%')
+        </if>
+        ORDER BY ao.create_time desc
+    </select>
+
+    <select id="saleOrderList" resultType="com.lion.system.domain.AppModuleUnused">
+        SELECT amu.id,amu.content,amu.phone,amu.picture,
+        amu.place,amu.user_id,amu.price,amu.sale_type,amu.`status`,
+        ao.pay_time as create_time,ao.order_id as orderId,ao.pay_status,ao.button_status
+        FROM app_order ao
+        left join app_module_unused amu on amu.id = ao.unused_id
+        where 1 = 1
+        <if test="userId != null">
+            AND amu.user_id = #{userId}
+        </if>
+        AND ao.pay_status != 0
+        <if test="search != null and search != ''">
+            AND amu.content like concat('%', #{search}, '%')
+        </if>
+        ORDER BY ao.create_time desc
+    </select>
+</mapper>

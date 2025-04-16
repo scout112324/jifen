@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Maven: com.volcengine:volc-sdk-java:1.0.160">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../apache-maven-3.8.5/rep/com/volcengine/volc-sdk-java/1.0.160/volc-sdk-java-1.0.160.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../apache-maven-3.8.5/rep/com/volcengine/volc-sdk-java/1.0.160/volc-sdk-java-1.0.160-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../apache-maven-3.8.5/rep/com/volcengine/volc-sdk-java/1.0.160/volc-sdk-java-1.0.160-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

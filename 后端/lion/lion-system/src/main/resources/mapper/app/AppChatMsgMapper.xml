@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lion.system.mapper.AppChatMsgMapper">
+    <select id="selectMsg" resultType="com.lion.system.domain.AppChatMsg">
+        SELECT send_and_accept_open_id,max(id) as id FROM app_chat_msg
+        WHERE 1 = 1
+        <if test="openId != null and openId != ''">
+            AND send_and_accept_open_id like concat('%', #{openId}, '%')
+        </if>
+        <if test="search != null and search != ''">
+            AND msg like concat('%', #{search}, '%')
+        </if>
+        GROUP BY send_and_accept_open_id
+        ORDER BY max(id) desc
+    </select>
+</mapper>

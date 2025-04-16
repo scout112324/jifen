@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f6486674-1610-4016-866e-2098014b49b7" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="xiexiaoyi2.0" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHome" value="C:\Program Files\JetBrains\IntelliJ IDEA 2020.2.2\plugins\maven\lib\maven3" />
+        <option name="userSettingsFile" value="D:\apache-maven-3.8.5\conf\settings-maven.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="2Vy46LqBAd9CZUjy8sPnGbxZt26" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RequestMappingsPanelOrder0" value="0" />
+    <property name="RequestMappingsPanelOrder1" value="1" />
+    <property name="RequestMappingsPanelWidth0" value="75" />
+    <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../youleOxygenBack" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="restartRequiresConfirmation" value="false" />
+    <property name="settings.editor.selected.configurable" value="MavenSettings" />
+  </component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RunManager" selected="Spring Boot.RuoYiApplication">
+    <configuration name="BaiDuUtils" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.lion.common.utils.BaiDuUtils" />
+      <module name="lion-common" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.lion.common.utils.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
+      <option name="arquillianRunConfiguration">
+        <value>
+          <option name="containerStateName" value="" />
+        </value>
+      </option>
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RuoYiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="lion-admin" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.lion.LionBootApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.BaiDuUtils" />
+        <item itemvalue="Application.BaiDuUtils" />
+        <item itemvalue="Application.BaiDuUtils" />
+        <item itemvalue="Application.BaiDuUtils" />
+        <item itemvalue="Application.BaiDuUtils" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f6486674-1610-4016-866e-2098014b49b7" name="Default Changelist" comment="" />
+      <created>1695794810930</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1695794810930</updated>
+      <workItem from="1695794812243" duration="686000" />
+      <workItem from="1723195138960" duration="1169000" />
+      <workItem from="1723442881691" duration="5188000" />
+      <workItem from="1723462170336" duration="3000" />
+      <workItem from="1723537570731" duration="2772000" />
+      <workItem from="1723601936748" duration="9659000" />
+      <workItem from="1724132920565" duration="2766000" />
+      <workItem from="1724313855520" duration="610000" />
+      <workItem from="1727145232764" duration="2255000" />
+      <workItem from="1727167162989" duration="2695000" />
+      <workItem from="1728348915693" duration="13000" />
+      <workItem from="1728348937899" duration="596000" />
+      <workItem from="1728461804731" duration="601000" />
+      <workItem from="1729732647256" duration="17226000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state width="451" height="466" key="DebuggerActiveHint" timestamp="1723627243405">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state width="451" height="466" key="DebuggerActiveHint/0.0.2048.1112@0.0.2048.1112" timestamp="1723627243405" />
+    <state x="805" y="310" key="FileChooserDialogImpl" timestamp="1723709790712">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state x="805" y="310" key="FileChooserDialogImpl/0.0.2048.1112@0.0.2048.1112" timestamp="1723709790712" />
+    <state width="2005" height="441" key="GridCell.Tab.0.bottom" timestamp="1723709793488">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state width="2005" height="441" key="GridCell.Tab.0.bottom/0.0.2048.1112@0.0.2048.1112" timestamp="1723709793488" />
+    <state width="2005" height="441" key="GridCell.Tab.0.center" timestamp="1723709793488">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state width="2005" height="441" key="GridCell.Tab.0.center/0.0.2048.1112@0.0.2048.1112" timestamp="1723709793488" />
+    <state width="2005" height="441" key="GridCell.Tab.0.left" timestamp="1723709793488">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state width="2005" height="441" key="GridCell.Tab.0.left/0.0.2048.1112@0.0.2048.1112" timestamp="1723709793488" />
+    <state width="2005" height="441" key="GridCell.Tab.0.right" timestamp="1723709793488">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state width="2005" height="441" key="GridCell.Tab.0.right/0.0.2048.1112@0.0.2048.1112" timestamp="1723709793488" />
+    <state width="2005" height="441" key="GridCell.Tab.1.bottom" timestamp="1723709793488">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state width="2005" height="441" key="GridCell.Tab.1.bottom/0.0.2048.1112@0.0.2048.1112" timestamp="1723709793488" />
+    <state width="2005" height="441" key="GridCell.Tab.1.center" timestamp="1723709793488">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state width="2005" height="441" key="GridCell.Tab.1.center/0.0.2048.1112@0.0.2048.1112" timestamp="1723709793488" />
+    <state width="2005" height="441" key="GridCell.Tab.1.left" timestamp="1723709793488">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state width="2005" height="441" key="GridCell.Tab.1.left/0.0.2048.1112@0.0.2048.1112" timestamp="1723709793488" />
+    <state width="2005" height="441" key="GridCell.Tab.1.right" timestamp="1723709793488">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state width="2005" height="441" key="GridCell.Tab.1.right/0.0.2048.1112@0.0.2048.1112" timestamp="1723709793488" />
+    <state x="526" y="200" key="SettingsEditor" timestamp="1723195163722">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state x="526" y="200" key="SettingsEditor/0.0.2048.1112@0.0.2048.1112" timestamp="1723195163722" />
+    <state x="829" y="469" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2" timestamp="1730277174026">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state x="829" y="469" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2/0.0.2048.1112@0.0.2048.1112" timestamp="1730277174026" />
+    <state x="724" y="259" width="1132" height="594" key="find.popup" timestamp="1729757830872">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state x="724" y="259" width="1132" height="594" key="find.popup/0.0.2048.1112@0.0.2048.1112" timestamp="1729757830872" />
+    <state x="687" y="243" width="672" height="678" key="search.everywhere.popup" timestamp="1729752081257">
+      <screen x="0" y="0" width="2048" height="1112" />
+    </state>
+    <state x="687" y="243" width="672" height="678" key="search.everywhere.popup/0.0.2048.1112@0.0.2048.1112" timestamp="1729752081257" />
+  </component>
+</project>

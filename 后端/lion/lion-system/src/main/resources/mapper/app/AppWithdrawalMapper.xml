@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lion.system.mapper.AppWithdrawalMapper">
+    <select id="list" parameterType="AppWithdrawalListQuery" resultType="com.lion.system.domain.AppWithdrawal">
+        SELECT aw.*,au.nickname,au.photo FROM app_withdrawal aw
+        left join app_user au on au.id = aw.user_id
+        WHERE 1 = 1
+        <if test="nickname != null and nickname != ''">
+            AND au.nickname like concat('%', #{nickname}, '%')
+        </if>
+        <if test="userId != null">
+            AND au.id = #{userId}
+        </if>
+        <if test="status != null">
+            AND aw.status = #{status}
+        </if>
+        ORDER BY aw.create_time
+    </select>
+</mapper>

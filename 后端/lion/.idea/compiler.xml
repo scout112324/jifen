@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="lion-common" />
+        <module name="lion-admin" />
+        <module name="lion-framework" />
+        <module name="lion-system" />
+        <module name="lion-quartz" />
+        <module name="lion-generator" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="lion" target="1.8" />
+      <module name="lion-admin" target="1.8" />
+      <module name="lion-common" target="1.8" />
+      <module name="lion-framework" target="1.8" />
+      <module name="lion-generator" target="1.8" />
+      <module name="lion-quartz" target="1.8" />
+      <module name="lion-system" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

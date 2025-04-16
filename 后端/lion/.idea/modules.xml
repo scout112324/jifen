@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/lion.iml" filepath="$PROJECT_DIR$/lion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lion-admin/lion-admin.iml" filepath="$PROJECT_DIR$/lion-admin/lion-admin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lion-common/lion-common.iml" filepath="$PROJECT_DIR$/lion-common/lion-common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lion-framework/lion-framework.iml" filepath="$PROJECT_DIR$/lion-framework/lion-framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lion-generator/lion-generator.iml" filepath="$PROJECT_DIR$/lion-generator/lion-generator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lion-quartz/lion-quartz.iml" filepath="$PROJECT_DIR$/lion-quartz/lion-quartz.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lion-system/lion-system.iml" filepath="$PROJECT_DIR$/lion-system/lion-system.iml" />
+    </modules>
+  </component>
+</project>
