@@ -31,7 +31,7 @@
 					</view>
 				</view>
 			</view>
-			<view class="attachment-community" v-if="showDataPicker">
+			<view class="attachment-community" v-if="showDataPicker && communityList.length > 0">
 				<view class="title">
 					<image class="life" src="../../static/home/shequnbiaoti.png" mode=""></image>
 					<view class="more"></view>
