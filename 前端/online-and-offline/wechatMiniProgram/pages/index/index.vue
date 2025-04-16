@@ -31,7 +31,7 @@
 					</view>
 				</view>
 			</view>
-			<view class="attachment-community" v-if="showDataPicker && communityList.length > 0">
+			<view class="attachment-community" v-if="showDataPicker">
 				<view class="title">
 					<image class="life" src="../../static/home/shequnbiaoti.png" mode=""></image>
 					<view class="more"></view>
@@ -51,7 +51,7 @@
 					</view>
 				</view>
 				<view class="life-list" v-if="unusedList.length>0">
-					<swiper class="swiper" circular :autoplay="autoplay"
+					<swiper class="swiper" circular :indicator-dots="indicatorDots" :autoplay="autoplay"
 						:interval="interval" :duration="duration">
 						<swiper-item v-for="item in unusedList" :key="item.id">
 							<view class="swiper-item">
@@ -64,6 +64,12 @@
 						</swiper-item>
 					</swiper>
 				</view>
+				<!-- <view class="life-list" v-if="unusedList.length>0">
+					<view class="lift-item" v-for="item in unusedList" :key="item.id">
+						<info-item :pageType="pageType" :itemData="item" @unusedChangeStatus="unusedChangeStatus"
+							@handleJumpDetail="handleJumpDetail(item)"></info-item>
+					</view>
+				</view> -->
 				<view class="occupy-text" v-else>
 					当前区域没有内容，请切换区域或发布内容。
 				</view>
@@ -154,7 +160,7 @@
 				showHomeUrl: false,
 
 				background: ['color1', 'color2', 'color3'],
-				indicatorDots: false,
+				indicatorDots: true,
 				autoplay: true,
 				interval: 2000,
 				duration: 500
@@ -164,40 +170,9 @@
 			// 微信授权登录
 			let openId = uni.getStorageSync('openId')
 			if (openId) {
-				// 先检查地理位置权限
-				uni.getSetting({
-					success: (res) => {
-						if (!res.authSetting['scope.userLocation']) {
-							// 未授权，请求授权
-							uni.authorize({
-								scope: 'scope.userLocation',
-								success: () => {
-									this.initLocationAndData()
-								},
-								fail: () => {
-									uni.showModal({
-										title: '提示',
-										content: '需要您授权地理位置权限才能使用相关功能',
-										success: (res) => {
-											if (res.confirm) {
-												uni.openSetting({
-													success: (res) => {
-														if (res.authSetting['scope.userLocation']) {
-															this.initLocationAndData()
-														}
-													}
-												})
-											}
-										}
-									})
-								}
-							})
-						} else {
-							// 已授权
-							this.initLocationAndData()
-						}
-					}
-				})
+				this.getCrowdList()
+				this.getUnusedList()
+				this.getHomeUrl()
 			} else {
 				// 没有值
 				uni.showLoading({
@@ -208,8 +183,15 @@
 		},
 		created() {
 			this.areaTree = areaData
-			// 初始化时不直接使用地理位置信息
-			this.areas = []
+			this.areas = [{
+					text: `${uni.getStorageSync('province')}`,
+					value: `${uni.getStorageSync('province')}`
+				},
+				{
+					text: `${uni.getStorageSync('district')}`,
+					value: `${uni.getStorageSync('district')}`
+				}
+			]
 			// 获取公告数据
 			this.getNoticeData()
 			this.getTabList()
@@ -239,24 +221,6 @@
 			}
 		},
 		methods: {
-			initLocationAndData() {
-				// 获取当前位置
-				uni.getLocation({
-					type: 'gcj02',
-					success: (res) => {
-						// 获取到位置后更新数据
-						this.getCrowdList()
-						this.getUnusedList()
-						this.getHomeUrl()
-					},
-					fail: () => {
-						uni.showToast({
-							title: '获取位置失败',
-							icon: 'none'
-						})
-					}
-				})
-			},
 			getHomeUrl() {
 				homeUrl({}).then(res => {
 					if (res.code === 200) {
@@ -297,18 +261,12 @@
 					}).toString()
 				}).then(res => {
 					if (res.code === 200) {
-						// 添加调试日志
-						console.log('位置更新成功，重新获取社群数据')
 						this.getCrowdList()
 						this.getUnusedList()
 
 						uni.$emit('getUnusedListChange')
 						uni.$emit('getChangeMessage')
-					} else {
-						console.error('位置更新失败：', res)
 					}
-				}).catch(err => {
-					console.error('位置更新异常：', err)
 				})
 			},
 			// 点赞,收藏状态改变
@@ -335,48 +293,20 @@
 								uni.setStorageSync('openId', res.data)
 								uni.hideLoading();
 								request.header.openId = res.data;
-								
+								that.changePlaceUser();
+
 								// 使用登录凭证获取用户信息
 								uni.getUserInfo({
 									provider: 'weixin',
 									success: function(infoRes) {
-										uni.setStorageSync('nickName', infoRes.userInfo.nickName)
-										uni.setStorageSync('avatarUrl', infoRes.userInfo.avatarUrl)
+										console.log("infoRes", infoRes, infoRes
+											.userInfo); // 打印用户信息
+										uni.setStorageSync('nickName', infoRes.userInfo
+											.nickName)
+										uni.setStorageSync('avatarUrl', infoRes.userInfo
+											.avatarUrl)
 									}
 								});
-								
-								// 检查地理位置权限
-								uni.getSetting({
-									success: (res) => {
-										if (!res.authSetting['scope.userLocation']) {
-											uni.authorize({
-												scope: 'scope.userLocation',
-												success: () => {
-													that.initLocationAndData()
-												},
-												fail: () => {
-													uni.showModal({
-														title: '提示',
-														content: '需要您授权地理位置权限才能使用相关功能',
-														success: (res) => {
-															if (res.confirm) {
-																uni.openSetting({
-																	success: (res) => {
-																		if (res.authSetting['scope.userLocation']) {
-																			that.initLocationAndData()
-																		}
-																	}
-																})
-															}
-														}
-													})
-												}
-											})
-										} else {
-											that.initLocationAndData()
-										}
-									}
-								})
 							}
 						})
 					}
@@ -432,15 +362,7 @@
 				}).then(res => {
 					if (res.code === 200) {
 						this.communityList = res.data
-						// 添加调试日志
-						console.log('附近社群数据：', this.communityList)
-						console.log('附近社群数量：', this.communityList.length)
-						console.log('显示条件：', this.showDataPicker && this.communityList.length > 0)
-					} else {
-						console.error('获取附近社群失败：', res)
 					}
-				}).catch(err => {
-					console.error('获取附近社群异常：', err)
 				})
 			},
 			// 点击加入社群
