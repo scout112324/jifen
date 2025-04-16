@@ -34,7 +34,7 @@
 			}
 		]
 	},
-	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+	"pages": [
 		{
 			"path": "pages/index/index",
 			"style": {
@@ -53,47 +53,11 @@
 			}
 		},
 		{
-			"path": "pages/unused/free",
-			"style": {
-				"navigationBarTitleText": "闲置专区",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/unused/detailUnused/detail",
-			"style": {
-				"navigationBarTitleText": "闲置详情",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/unused/addUnused/addUnused",
-			"style": {
-				"navigationBarTitleText": "发布闲置",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
 			"path": "pages/message/index",
 			"style": {
 				"navigationBarTitleText": "资讯",
 				"enablePullDownRefresh": true,
 				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/message/detailMessage/detail",
-			"style": {
-				"navigationBarTitleText": "资讯详情",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
 				"navigationBarTextStyle": "black"
 			}
 		},
@@ -105,272 +69,349 @@
 				"navigationStyle": "custom",
 				"navigationBarTextStyle": "black"
 			}
-		},
-		{
-			"path": "pages/index/service/service",
-			"style": {
-				"navigationBarTitleText": "综合服务",
-				"enablePullDownRefresh": false,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/modules/serviceDetail/serviceDetail",
-			"style": {
-				"navigationBarTitleText": "综合服务详情",
-				"enablePullDownRefresh": false,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/community",
-			"style": {
-				"navigationBarTitleText": "附近社群",
-				"enablePullDownRefresh": false,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/partTime",
-			"style": {
-				"navigationBarTitleText": "兼职入口",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/modules/partTimePublish/partTimePublish",
-			"style": {
-				"navigationBarTitleText": "发布兼职",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/modules/partTimeDetail/partTimeDetail",
-			"style": {
-				"navigationBarTitleText": "兼职详情",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/houseTransfer",
-			"style": {
-				"navigationBarTitleText": "房屋转让",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/modules/houseTransferDetail/houseTransferDetail",
-			"style": {
-				"navigationBarTitleText": "房屋转让详情",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/modules/houseTransferPublish/houseTransferPublish",
-			"style": {
-				"navigationBarTitleText": "房屋转让",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/lookForPeople",
-			"style": {
-				"navigationBarTitleText": "寻人寻物",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/modules/lookForPeopleDetail/lookForPeopleDetail",
-			"style": {
-				"navigationBarTitleText": "寻人寻物详情",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		}, {
-			"path": "pages/index/service/modules/lookForPeoplePublish/lookForPeoplePublish",
-			"style": {
-				"navigationBarTitleText": "发布寻物",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/intraCityActivity",
-			"style": {
-				"navigationBarTitleText": "同城活动",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/modules/intraCityDetail/intraCityDetail",
-			"style": {
-				"navigationBarTitleText": "同城活动详情",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-
-		}, {
-			"path": "pages/index/service/modules/intraCityPublish/intraCityPublish",
-			"style": {
-				"navigationBarTitleText": "同城活动",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-
-		},
-		{
-			"path": "pages/index/service/largeShipmentClearance",
-			"style": {
-				"navigationBarTitleText": "大件清运",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-		},
-		{
-			"path": "pages/index/service/modules/largeShipmentDetail/largeShipmentDetail",
-			"style": {
-				"navigationBarTitleText": "大件清运详情",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		}, {
-			"path": "pages/index/service/modules/largeShipmentPublish/largeShipmentPublish",
-			"style": {
-				"navigationBarTitleText": "大件清运",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-
-		},
-		{
-			"path": "pages/user/collection/collection",
-			"style": {
-				"navigationBarTitleText": "收藏列表",
-				"enablePullDownRefresh": true,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-
-		}, {
-			"path": "pages/user/upvote/upvote",
-			"style": {
-				"navigationBarTitleText": "点赞列表",
-				"enablePullDownRefresh": true,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-
-		}, {
-			"path": "pages/user/message/message",
-			"style": {
-				"navigationBarTitleText": "",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-
-		}, {
-			"path": "pages/user/activity/activity",
-			"style": {
-				"navigationBarTitleText": "我的活动",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-
-		}, {
-			"path": "pages/user/publish/publish",
-			"style": {
-				"navigationBarTitleText": "我的发布",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-
-		}, {
-			"path": "pages/user/trading/trading",
-			"style": {
-				"navigationBarTitleText": "交易记录",
-				"enablePullDownRefresh": true,
-				"navigationStyle": "custom",
-				"navigationBarTextStyle": "black"
-			}
-
-		}, {
-			"path": "pages/user/feedback/feedback",
-			"style": {
-				"navigationBarTitleText": "意见反馈",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-
-		}, {
-			"path": "pages/user/chat/chat",
-			"style": {
-				"navigationBarTitleText": "在线聊天",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
-		}, {
-			"path": "pages/unused/payDetail",
-			"style": {
-				"navigationBarTitleText": "订单确认",
-				"enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-			}
 		}
-	    ,{
-            "path" : "pages/index/service/notice/notice",
-            "style" :                                                                                    
-            {
-                "navigationBarTitleText": "公告详情",
-                "enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-            }
-            
-        }
-        ,{
-            "path" : "pages/unused/address",
-            "style" :                                                                                    
-            {
-                "navigationBarTitleText": "收货地址",
-                "enablePullDownRefresh": false,
-				"navigationBarBackgroundColor": "#FBE64D",
-				"navigationBarTextStyle": "black"
-            }
-            
-        }
-    ],
+	],
+	"subPackages": [
+		{
+			"root": "pages/unused/sub",
+			"name": "unused",
+			"pages": [
+				{
+					"path": "free",
+					"style": {
+						"navigationBarTitleText": "闲置专区",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "detailUnused/detail",
+					"style": {
+						"navigationBarTitleText": "闲置详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "addUnused/addUnused",
+					"style": {
+						"navigationBarTitleText": "发布闲置",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "payDetail",
+					"style": {
+						"navigationBarTitleText": "订单确认",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "address",
+					"style": {
+						"navigationBarTitleText": "收货地址",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/message/sub",
+			"name": "message",
+			"pages": [
+				{
+					"path": "detailMessage/detail",
+					"style": {
+						"navigationBarTitleText": "资讯详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/service",
+			"name": "service",
+			"pages": [
+				{
+					"path": "index",
+					"style": {
+						"navigationBarTitleText": "综合服务",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "detail",
+					"style": {
+						"navigationBarTitleText": "综合服务详情",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "community",
+					"style": {
+						"navigationBarTitleText": "附近社群",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "notice",
+					"style": {
+						"navigationBarTitleText": "公告详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "partTime/index",
+					"style": {
+						"navigationBarTitleText": "兼职入口",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "partTime/publish",
+					"style": {
+						"navigationBarTitleText": "发布兼职",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "partTime/detail",
+					"style": {
+						"navigationBarTitleText": "兼职详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "house/index",
+					"style": {
+						"navigationBarTitleText": "房屋转让",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "house/detail",
+					"style": {
+						"navigationBarTitleText": "房屋转让详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "house/publish",
+					"style": {
+						"navigationBarTitleText": "房屋转让",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "lookfor/index",
+					"style": {
+						"navigationBarTitleText": "寻人寻物",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "lookfor/detail",
+					"style": {
+						"navigationBarTitleText": "寻人寻物详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "lookfor/publish",
+					"style": {
+						"navigationBarTitleText": "寻人寻物",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "large/index",
+					"style": {
+						"navigationBarTitleText": "大件清运",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "large/detail",
+					"style": {
+						"navigationBarTitleText": "大件清运详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "large/publish",
+					"style": {
+						"navigationBarTitleText": "大件清运",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "activity/index",
+					"style": {
+						"navigationBarTitleText": "同城活动",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "activity/detail",
+					"style": {
+						"navigationBarTitleText": "同城活动详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "activity/publish",
+					"style": {
+						"navigationBarTitleText": "同城活动",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/user/sub",
+			"name": "ucenter",
+			"pages": [
+				{
+					"path": "collection/collection",
+					"style": {
+						"navigationBarTitleText": "收藏列表",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "upvote/upvote",
+					"style": {
+						"navigationBarTitleText": "点赞列表",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "message/message",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "activity/activity",
+					"style": {
+						"navigationBarTitleText": "我的活动",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "publish/publish",
+					"style": {
+						"navigationBarTitleText": "我的发布",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "trading/trading",
+					"style": {
+						"navigationBarTitleText": "交易记录",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "feedback/feedback",
+					"style": {
+						"navigationBarTitleText": "意见反馈",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				},
+				{
+					"path": "chat/chat",
+					"style": {
+						"navigationBarTitleText": "在线聊天",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FBE64D",
+						"navigationBarTextStyle": "black"
+					}
+				}
+			]
+		}
+	],
+	"preloadRule": {
+		"pages/index/index": {
+			"network": "all",
+			"packages": ["service"]
+		},
+		"pages/unused/index": {
+			"network": "all",
+			"packages": ["unused"]
+		},
+		"pages/message/index": {
+			"network": "all",
+			"packages": ["message"]
+		},
+		"pages/user/index": {
+			"network": "all",
+			"packages": ["ucenter"]
+		}
+	},
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
 		"navigationBarTitleText": "uni-app",

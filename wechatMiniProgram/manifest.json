@@ -54,11 +54,29 @@
 		"appid": "wxc1249a69a977e112",
 		"setting": {
 			"urlCheck": false,
+			"es6": true,
+			"postcss": true,
 			"minified": true,
-			"uglifyFileName": true
+			"uglifyFileName": false,
+			"enhance": false,
+			"packNpmManually": true,
+			"packNpmRelationList": [],
+			"minifyWXSS": true,
+			"minifyWXML": true,
+			"useCompilerPlugins": false,
+			"ignoreUploadUnusedFiles": true,
+			"babelSetting": {
+				"ignore": [],
+				"disablePlugins": [],
+				"outputPath": ""
+			}
 		},
 		"usingComponents": true,
-		"requiredPrivateInfos": ["getLocation", "chooseLocation"]
+		"requiredPrivateInfos": ["getLocation", "chooseLocation"],
+		"optimization": {
+			"subPackages": true
+		},
+		"lazyCodeLoading": "requiredComponents"
 	},
 	"mp-alipay": {
 		"usingComponents": true
