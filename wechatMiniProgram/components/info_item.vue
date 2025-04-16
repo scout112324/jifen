@@ -300,8 +300,12 @@
 				display: flex;
 				justify-content: space-between;
 				align-items: center;
+				width: 100%;
 
 				.left {
+					flex: 1;
+					margin-right: 20rpx;
+
 					.nickname {
 						font-size: 30rpx;
 						font-family: PingFangSC-Medium, PingFang SC;
@@ -321,11 +325,13 @@
 				}
 
 				.price {
+					flex-shrink: 0;
 					font-size: 36rpx;
 					font-family: PingFangSC-Semibold, PingFang SC;
 					font-weight: 600;
 					color: #000000;
 					line-height: 30rpx;
+					white-space: nowrap;
 
 					.unit {
 						font-size: 22rpx;

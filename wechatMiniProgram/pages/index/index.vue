@@ -31,7 +31,7 @@
 					</view>
 				</view>
 			</view>
-			<view class="attachment-community" v-if="showDataPicker">
+			<view class="attachment-community" v-if="showDataPicker && communityList.length > 0">
 				<view class="title">
 					<image class="life" src="../../static/home/shequnbiaoti.png" mode=""></image>
 					<view class="more"></view>
@@ -51,7 +51,7 @@
 					</view>
 				</view>
 				<view class="life-list" v-if="unusedList.length>0">
-					<swiper class="swiper" circular :indicator-dots="indicatorDots" :autoplay="autoplay"
+					<swiper class="swiper" circular :indicator-dots="false" :autoplay="autoplay"
 						:interval="interval" :duration="duration">
 						<swiper-item v-for="item in unusedList" :key="item.id">
 							<view class="swiper-item">
