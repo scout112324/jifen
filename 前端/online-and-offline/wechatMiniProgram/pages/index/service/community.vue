@@ -9,7 +9,7 @@
 			<view class="left">
 				<view class="line"></view>
 				<view class="transmit">
-					请在首页切换定位以切换附近社群
+					{{locationText}}
 				</view>
 			</view>
 			<view class="right">
@@ -43,6 +43,8 @@
 	import {
 		getCrowd
 	} from "@/api/index/index.js"
+	import { requestLocationPermission } from '@/utils/location.js'
+	
 	export default {
 		components: {
 			communityItem
@@ -56,11 +58,12 @@
 				show: false,
 				content: 'test',
 				communityList: [],
-				communityInfo: {}
+				communityInfo: {},
+				locationText: '请授权获取位置信息以查看附近社群'
 			}
 		},
-		created() {
-			this.getCrowdList()
+		onLoad() {
+			this.initLocation()
 		},
 		methods: {
 			handleBack() {
@@ -68,10 +71,17 @@
 					url: "/pages/index/index"
 				})
 			},
-			handleTransmit() {
-				uni.switchTab({
-					url: "/pages/index/index"
-				})
+			async handleTransmit() {
+				try {
+					const location = await requestLocationPermission()
+					this.locationText = `当前位置：${location.district}`
+					this.getCrowdList()
+				} catch (err) {
+					uni.showToast({
+						title: '获取位置失败',
+						icon: 'none'
+					})
+				}
 			},
 			joinCommunity(item) {
 				this.communityInfo = item
@@ -90,6 +100,15 @@
 					}
 				})
 			},
+			// 初始化位置信息
+			async initLocation() {
+				const province = uni.getStorageSync('province')
+				const district = uni.getStorageSync('district')
+				if (province && district) {
+					this.locationText = `当前位置：${district}`
+					this.getCrowdList()
+				}
+			}
 		}
 	}
 </script>

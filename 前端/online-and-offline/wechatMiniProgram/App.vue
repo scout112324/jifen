@@ -5,56 +5,13 @@
 	import store from '@/store/index.js';
 	export default {
 		onLaunch: function() {
-
+			// 初始化逻辑
 		},
-
 		onShow: function() {
-			// 获取位置信息
-			uni.authorize({
-				scope: 'scope.userLocation',
-				success() {
-					uni.getLocation({
-						type: 'gcj02',
-						success(res) {
-							uni.setStorageSync('latitude', res.latitude);
-							uni.setStorageSync('longitude', res.longitude);
-							let option = {
-								latitude: res.latitude,
-								longitude: res.longitude
-							}
-							getArea(option).then(res => {
-								if (res.statusCode === 200) {
-									uni.setStorageSync('province', res.data.result
-										.addressComponent.province);
-									uni.setStorageSync('district', res.data.result
-										.addressComponent.district);
-
-									let addressComponent = res.data.result
-										.addressComponent;
-									store.commit('SET_PROVINCE', addressComponent.province);
-									store.commit('SET_DISTRICT', addressComponent.district);
-									let defaultAreas = [{
-											text: `${addressComponent.province}`,
-											value: `${addressComponent.province}`
-										},
-										{
-											text: `${addressComponent.district}`,
-											value: `${addressComponent.district}`
-										}
-									];
-									store.commit('SET_DEFAULTAREAS', defaultAreas);
-								}
-							})
-						},
-						fail(e) {
-							// empty
-						}
-					})
-				}
-			})
+			// 其他初始化逻辑
 		},
 		onHide: function() {
-
+			// 清理逻辑
 		}
 	}
 </script>
