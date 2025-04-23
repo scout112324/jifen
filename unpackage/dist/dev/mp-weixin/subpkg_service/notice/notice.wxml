@@ -1,0 +1,1 @@
+<view class="detail-page data-v-21ccc930"><view class="container data-v-21ccc930"><view class="title data-v-21ccc930">{{''+noticeData.title+''}}</view><view class="content data-v-21ccc930"><rich-text nodes="{{noticeData.content}}"></rich-text></view></view></view>

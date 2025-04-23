@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "寻人寻物详情",
+  "enablePullDownRefresh": false,
+  "navigationBarBackgroundColor": "#FBE64D",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "comment": "/components/comment",
+    "comment-input": "/components/commentInput"
+  }
+}

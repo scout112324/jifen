@@ -1,0 +1,13 @@
+{
+  "navigationBarTitleText": "闲置专区",
+  "enablePullDownRefresh": true,
+  "navigationStyle": "custom",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "u-navbar": "/uni_modules/uview-ui/components/u-navbar/u-navbar",
+    "u-icon": "/uni_modules/uview-ui/components/u-icon/u-icon",
+    "uni-easyinput": "/uni_modules/uni-easyinput/components/uni-easyinput/uni-easyinput",
+    "u-button": "/uni_modules/uview-ui/components/u-button/u-button",
+    "info-item": "/components/info_item"
+  }
+}

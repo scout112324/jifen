@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "房屋转让详情",
+  "enablePullDownRefresh": false,
+  "navigationBarBackgroundColor": "#FBE64D",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "comment": "/components/comment",
+    "comment-input": "/components/commentInput"
+  }
+}

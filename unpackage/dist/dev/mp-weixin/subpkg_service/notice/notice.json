@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "公告详情",
+  "enablePullDownRefresh": false,
+  "navigationBarBackgroundColor": "#FBE64D",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {}
+}

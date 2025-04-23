@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "兼职详情",
+  "enablePullDownRefresh": false,
+  "navigationBarBackgroundColor": "#FBE64D",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "uni-tag": "/uni_modules/uni-tag/components/uni-tag/uni-tag",
+    "comment": "/components/comment",
+    "comment-input": "/components/commentInput"
+  }
+}

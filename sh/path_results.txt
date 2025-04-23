@@ -1,0 +1,163 @@
+检查页面跳转路径...
+检查navigator组件...
+检查静态资源引用...
+./unpackage/dist/dev/mp-weixin/components/submit.js:      toc: __webpack_require__(/*! ../static/chat/voice.png */ 751),
+./unpackage/dist/dev/mp-weixin/components/submit.js:      this.toc = __webpack_require__(/*! ../static/chat/voice.png */ 751);
+./unpackage/dist/dev/mp-weixin/components/submit.js:      this.toc = __webpack_require__(/*! ../static/chat/voice.png */ 751);
+./unpackage/dist/dev/mp-weixin/common/vendor.js:      "iconPath": "static/tabbar/shouye.png",
+./unpackage/dist/dev/mp-weixin/common/vendor.js:      "selectedIconPath": "static/tabbar/shouye_set.png"
+./unpackage/dist/dev/mp-weixin/common/vendor.js:      "iconPath": "static/tabbar/xianzhi.png",
+./unpackage/dist/dev/mp-weixin/common/vendor.js:      "selectedIconPath": "static/tabbar/xianzhi_set.png"
+./unpackage/dist/dev/mp-weixin/common/vendor.js:      "iconPath": "static/tabbar/zixun.png",
+./unpackage/dist/dev/mp-weixin/common/vendor.js:      "selectedIconPath": "static/tabbar/zixun_set.png"
+./unpackage/dist/dev/mp-weixin/common/vendor.js:      "iconPath": "static/tabbar/wode.png",
+./unpackage/dist/dev/mp-weixin/common/vendor.js:      "selectedIconPath": "static/tabbar/wode_set.png"
+./unpackage/dist/dev/mp-weixin/common/vendor.js:  !*** /Volumes/work/xianyu/wechatMiniProgram/static/chat/voice.png ***!
+./unpackage/dist/dev/mp-weixin/pages/user/index.js:        icon: "../../static/user/shoucang.png"
+./unpackage/dist/dev/mp-weixin/pages/user/index.js:        icon: "../../static/user/dianzan.png"
+./unpackage/dist/dev/mp-weixin/pages/user/index.js:        icon: "../../static/user/xiaoxi.png"
+./unpackage/dist/dev/mp-weixin/pages/user/index.js:        icon: "../../static/user/huodong.png"
+./unpackage/dist/dev/mp-weixin/pages/user/index.js:        icon: "../../static/user/fabu.png"
+./unpackage/dist/dev/mp-weixin/pages/user/index.js:        icon: "../../static/user/jiaoyi.png"
+./unpackage/dist/dev/mp-weixin/pages/user/index.js:        icon: "../../static/user/kefu.png"
+./unpackage/dist/dev/mp-weixin/pages/user/index.js:        icon: "../../static/user/yijian.png"
+./unpackage/dist/dev/mp-weixin/pages/user/index.js:        icon: "../../static/user/tixian.png"
+./components/user_item.vue:		<image v-else class="image" src="../../../static/chat/avatar.png" mode=""></image>
+./components/user_item.vue:					<image v-if="itemData.photo" class="avatar" src="../../../static/avatar.png" mode=""></image>
+./components/user_item.vue:					<image v-else class="avatar" src="../../../static/avatar.png" mode=""></image>
+./components/camera_item.vue:					<image class="close" src="../static/home/guanbi.png" mode=""></image>
+./components/camera_item.vue:					<image class="close" src="../static/home/guanbi.png" mode=""></image>
+./components/camera_item.vue:				<image src="../../../static/unused/tupian.png" mode="" style="width: 80rpx;height: 80rpx;">
+./components/commentChildren.vue:			<image v-else class="avatar" src="../static/avatar.png" mode=""></image>
+./components/commentChildren.vue:				<image v-if="itemData.toUsername" class="tiaozhuan" src="../static/home/tiaozhuan.png" mode=""></image>
+./components/comment.vue:				<image v-else class="avatar" src="../static/avatar.png" mode=""></image>
+./components/publish_item.vue:		<image class="image" v-else src="../../../static/chat/avatar.png" mode=""></image>
+./components/submit.vue:					<image src="../static/chat/emoji.png"></image>
+./components/submit.vue:					<image src="../static/chat/photo.png"></image>
+./components/submit.vue:						<image src="../static/chat/close.png" mode=""></image>
+./components/submit.vue:					<image src="../static/chat/photo.png"></image>
+./components/submit.vue:					<image src="../static/chat/camera.png"></image>
+./components/submit.vue:				toc: require('../static/chat/voice.png'),
+./components/submit.vue:				this.toc = require("../static/chat/voice.png");
+./components/submit.vue:				this.toc = require("../static/chat/voice.png");
+./components/info_item.vue:			<image v-else class="image" src="../static/avatar.png" mode="">
+./components/info_item.vue:					<image class="image" src="../static/components/share.png" mode=""></image>
+./components/info_item.vue:					<image v-if="itemData.support" class="image" src="../static/components/dianzan_set.png" mode="">
+./components/info_item.vue:					<image v-else class="image" src="../static/components/dianzan.png" mode=""></image>
+./components/info_item.vue:					<image v-if="itemData.star" class="image" src="../static/components/shoucang_set.png" mode="">
+./components/info_item.vue:					<image v-else class="image" src="../static/components/shoucang.png" mode=""></image>
+./components/info_item.vue:					<image class="image" src="../static/components/pinglun.png" mode=""></image>
+./components/info_item.vue:						<image class="image" src="../static/components/zhuanfa.png" mode=""></image>
+./pages/unused/addUnused/addUnused.vue:					<image class="dingwei" src="../../../static/home/dingwei.png" mode=""></image>
+./pages/unused/addUnused/addUnused.vue:					<!-- <image class="tiaozhuan" src="../../../static/unused/tiaozhuan.png" mode=""></image> -->
+./pages/unused/detailUnused/detail.vue:					<image v-else class="avatar" src="../../../static/avatar.png" mode=""></image>
+./pages/unused/detailUnused/detail.vue:						<image src="../../../static/home/lianxi.png" mode="aspectFit"
+./pages/unused/detailUnused/detail.vue:				<image class="icon" src="@/static/home/dianhua.png" mode=""></image>
+./pages/unused/detailUnused/detail.vue:					<image v-if="itemData.support" class="icon" src="../../../static/components/dianzan_set.png"
+./pages/unused/detailUnused/detail.vue:					<image v-else class="icon" src="../../../static/components/dianzan.png" mode=""></image>
+./pages/unused/detailUnused/detail.vue:					<image v-if="itemData.star" class="icon" src="../../../static/components/shoucang_set.png" mode="">
+./pages/unused/detailUnused/detail.vue:					<image v-else class="icon" src="../../../static/components/shoucang.png" mode=""></image>
+./pages/unused/detailUnused/detail.vue:					<image class="icon" src="../../../static/components/pinglun.png" mode=""></image>
+./pages/unused/payDetail.vue:					<image class="image" src="../../static/home/load.png" mode=""></image>
+./pages/unused/payDetail.vue:					<image class="icon" src="../../static/wxpay.png" mode=""></image>
+./pages/unused/payDetail.vue:					<image class="icon" src="../../static/success.png" mode=""></image>
+./pages/message/detailMessage/detail.vue:					<image v-if="itemData.support" class="icon" src="../../../static/components/dianzan_set.png"
+./pages/message/detailMessage/detail.vue:					<image v-else class="icon" src="../../../static/components/dianzan.png" mode=""></image>
+./pages/message/detailMessage/detail.vue:					<image v-if="itemData.star" class="icon" src="../../../static/components/shoucang_set.png" mode="">
+./pages/message/detailMessage/detail.vue:					<image v-else class="icon" src="../../../static/components/shoucang.png" mode=""></image>
+./pages/message/detailMessage/detail.vue:					<image class="icon" src="../../../static/components/pinglun.png" mode=""></image>
+./pages/message/detailMessage/detail.vue:						<image class="image" src="../../../static/components/zhuanfa.png" mode=""></image>
+./pages/user/index.vue:					<image v-else class="avatar" src="../../static/avatar.png" mode=""></image>
+./pages/user/index.vue:						icon: "../../static/user/shoucang.png"
+./pages/user/index.vue:						icon: "../../static/user/dianzan.png"
+./pages/user/index.vue:						icon: "../../static/user/xiaoxi.png"
+./pages/user/index.vue:						icon: "../../static/user/huodong.png"
+./pages/user/index.vue:						icon: "../../static/user/fabu.png"
+./pages/user/index.vue:						icon: "../../static/user/jiaoyi.png"
+./pages/user/index.vue:						icon: "../../static/user/kefu.png"
+./pages/user/index.vue:						icon: "../../static/user/yijian.png"
+./pages/user/index.vue:						icon: "../../static/user/tixian.png"
+./pages/user/collection/collection.vue:			<image class="occupy-image" src="../../../static/occupy.png" mode=""></image>
+./pages/user/chat/chat.vue:						<image v-else class="user-img" src="../../../static/avatar.png"></image>
+./pages/user/chat/chat.vue:						<image v-else class="user-img" src="../../../static/avatar.png"></image>
+./pages/user/activity/activity.vue:						<image class="image" v-else src="../../../static/chat/avatar.png" mode=""></image>
+./pages/user/activity/activity.vue:						<image v-else class="avatar" src="../../../static/avatar.png" mode=""></image>
+./pages/user/activity/activity.vue:			<image class="occupy-image" src="../../../static/occupy.png" mode=""></image>
+./pages/user/upvote/upvote.vue:			<image class="occupy-image" src="../../../static/occupy.png" mode=""></image>
+./pages/user/message/message.vue:				<image class="icon" src="../../../static/user/clear.png" mode=""></image>
+./pages/user/message/message.vue:					<image v-else class="left" src="../../../static/avatar.png" mode=""></image>
+./pages/user/message/message.vue:			<image class="occupy-image" src="../../../static/occupy.png" mode=""></image>
+./pages/user/feedback/feedback.vue:						<image src="../../../static/user/fuzhi.png" mode="aspectFit"
+./pages/user/publish/publish.vue:			<image class="occupy-image" src="../../../static/occupy.png" mode=""></image>
+./pages/user/trading/trading.vue:						<image v-if="item.photo" class="avatar" src="../../../static/avatar.png" mode=""></image>
+./pages/user/trading/trading.vue:						<image v-else class="avatar" src="../../../static/avatar.png" mode=""></image>
+./pages/user/trading/trading.vue:						<image class="logo" v-else src="../../../static/chat/avatar.png" mode=""></image>
+./pages/user/trading/trading.vue:			<image class="occupy-image" src="../../../static/occupy.png" mode=""></image>
+./pages/index/index.vue:					<image @click="handleAddressClick" class="dingwei" src="../../static/home/dingwei.png" mode="">
+./pages/index/index.vue:						<!-- <image class="xiala" src="../../static/home/xiala.png" mode=""></image> -->
+./pages/index/index.vue:					<image class="life" src="../../static/home/shequnbiaoti.png" mode=""></image>
+./pages/index/index.vue:					<image class="life" src="../../static/home/shenghuoquanbiaoti.png" mode=""></image>
+./pages/index/index.vue:						<image class="tiaozhuan" src="../../static/home/tiaozhuan.png" mode=""></image>
+./pages/index/service/components/partTimeItem.vue:			<image class="icon" src="../../../../static/home/dingwei.png" mode=""></image>
+./pages/index/service/components/partTimeItem.vue:					src="../../../../static/avatar.png" mode=""></image>
+./pages/index/service/components/intraCityItem.vue:			<image class="image" src="../../../../static/home/load.png" mode=""></image>
+./pages/index/service/components/intraCityItem.vue:				<image class="icon" src="../../../../static/home/tishi.png" mode=""></image>
+./pages/index/service/modules/largeShipmentPublish/largeShipmentPublish.vue:					<image class="dingwei" src="../../../../../static/home/dingwei.png" mode=""></image>
+./pages/index/service/modules/largeShipmentPublish/largeShipmentPublish.vue:					<!-- <image class="tiaozhuan" src="../../../../../static/unused/tiaozhuan.png" mode=""></image> -->
+./pages/index/service/modules/partTimeDetail/partTimeDetail.vue:					<image v-else class="avatar" src="../../../../../static/avatar.png" mode=""></image>
+./pages/index/service/modules/partTimeDetail/partTimeDetail.vue:						<image class="icon" src="../../../../../static/home/weixin.png" mode=""></image>
+./pages/index/service/modules/partTimeDetail/partTimeDetail.vue:						<image class="icon" src="../../../../../static/home/dianhua.png" mode=""></image>
+./pages/index/service/modules/partTimeDetail/partTimeDetail.vue:				<image class="icon" src="../../../../../static/home/dingwei.png" mode=""></image>
+./pages/index/service/modules/partTimeDetail/partTimeDetail.vue:					<image v-if="itemData.support" class="icon" src="../../../../../static/components/dianzan_set.png"
+./pages/index/service/modules/partTimeDetail/partTimeDetail.vue:					<image v-else class="icon" src="../../../../../static/components/dianzan.png" mode=""></image>
+./pages/index/service/modules/partTimeDetail/partTimeDetail.vue:					<image v-if="itemData.star" class="icon" src="../../../../../static/components/shoucang_set.png"
+./pages/index/service/modules/partTimeDetail/partTimeDetail.vue:					<image v-else class="icon" src="../../../../../static/components/shoucang.png" mode=""></image>
+./pages/index/service/modules/partTimeDetail/partTimeDetail.vue:					<image class="icon" src="../../../../../static/components/pinglun.png" mode=""></image>
+./pages/index/service/modules/houseTransferPublish/houseTransferPublish.vue:					<image class="dingwei" src="../../../../../static/home/dingwei.png" mode=""></image>
+./pages/index/service/modules/houseTransferPublish/houseTransferPublish.vue:					<!-- <image class="tiaozhuan" src="../../../../../static/unused/tiaozhuan.png" mode=""></image> -->
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:					<image v-else class="avatar" src="../../../../../static/avatar.png" mode=""></image>
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:						<image src="../../../../../static/components/zhuanfa.png" mode="aspectFit"
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:				<image class="icon" src="../../../../../static/home/phone.png" mode=""></image>
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:				<image class="icon" src="../../../../../static/home/dingwei.png" mode=""></image>
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:				<image class="icon" src="../../../../../static/home/dingwei.png" mode=""></image>
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:					<image v-if="itemData.support" class="icon" src="../../../../../static/components/dianzan_set.png"
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:					<image v-else class="icon" src="../../../../../static/components/dianzan.png" mode=""></image>
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:					<image v-if="itemData.star" class="icon" src="../../../../../static/components/shoucang_set.png"
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:					<image v-else class="icon" src="../../../../../static/components/shoucang.png" mode=""></image>
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:					<image class="icon" src="../../../../../static/components/pinglun.png" mode=""></image>
+./pages/index/service/modules/largeShipmentDetail/largeShipmentDetail.vue:					<image src="../../../../../static/home/dianhua.png" mode="aspectFit"
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:					<image v-else class="avatar" src="../../../../../static/avatar.png" mode=""></image>
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:						<image src="../../../../../static/components/zhuanfa.png" mode="aspectFit"
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:				<image class="icon" src="../../../../../static/home/phone.png" mode=""></image>
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:				<image class="icon" src="../../../../../static/home/dingwei.png" mode=""></image>
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:					<image v-if="itemData.support" class="icon" src="../../../../../static/components/dianzan_set.png"
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:					<image v-else class="icon" src="../../../../../static/components/dianzan.png" mode=""></image>
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:					<image v-if="itemData.star" class="icon" src="../../../../../static/components/shoucang_set.png"
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:					<image v-else class="icon" src="../../../../../static/components/shoucang.png" mode=""></image>
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:					<image class="icon" src="../../../../../static/components/pinglun.png" mode=""></image>
+./pages/index/service/modules/houseTransferDetail/houseTransferDetail.vue:					<image src="../../../../../static/home/dianhua.png" mode="aspectFit"
+./pages/index/service/modules/partTimePublish/partTimePublish.vue:			<image class="load" src="../../../../../static/home/load.png" mode=""></image>
+./pages/index/service/modules/partTimePublish/partTimePublish.vue:				<image class="icon" src="../../../../../static/home/dianhua.png" mode=""></image>
+./pages/index/service/modules/partTimePublish/partTimePublish.vue:				<image class="icon" src="../../../../../static/home/weixin.png" mode=""></image>
+./pages/index/service/modules/lookForPeopleDetail/lookForPeopleDetail.vue:					<image class="avatar" src="../../../../../static/avatar.png" mode=""></image>
+./pages/index/service/modules/lookForPeopleDetail/lookForPeopleDetail.vue:							<image src="../../../../../static/components/zhuanfa.png" mode="aspectFit"
+./pages/index/service/modules/lookForPeopleDetail/lookForPeopleDetail.vue:					<image v-if="itemData.support" class="icon" src="../../../../../static/components/dianzan_set.png"
+./pages/index/service/modules/lookForPeopleDetail/lookForPeopleDetail.vue:					<image v-else class="icon" src="../../../../../static/components/dianzan.png" mode=""></image>
+./pages/index/service/modules/lookForPeopleDetail/lookForPeopleDetail.vue:					<image v-if="itemData.star" class="icon" src="../../../../../static/components/shoucang_set.png"
+./pages/index/service/modules/lookForPeopleDetail/lookForPeopleDetail.vue:					<image v-else class="icon" src="../../../../../static/components/shoucang.png" mode=""></image>
+./pages/index/service/modules/lookForPeopleDetail/lookForPeopleDetail.vue:					<image class="icon" src="../../../../../static/components/pinglun.png" mode=""></image>
+./pages/index/service/modules/lookForPeopleDetail/lookForPeopleDetail.vue:					<image src="../../../../../static/home/dianhua.png" mode="aspectFit"
+./pages/index/service/modules/serviceDetail/serviceDetail.vue:						<image v-else class="image" src="./../../../../static/home/address.png" mode="">
+./pages/index/service/modules/serviceDetail/serviceDetail.vue:					<image class="icon" src="../../../../../static/home/dianhua.png" mode=""></image>
+./pages/index/service/modules/serviceDetail/serviceDetail.vue:					<image class="icon" src="../../../../../static/home/address.png" mode=""></image>
+./pages/index/service/modules/intraCityDetail/intraCityDetail.vue:				<image class="image" src="../../../../../static/home/load.png" mode=""></image>
+./pages/index/service/modules/intraCityDetail/intraCityDetail.vue:					<image v-else class="avatar" src="../../../../../static/avatar.png" mode=""></image>
+./pages/index/service/modules/intraCityDetail/intraCityDetail.vue:					<image v-if="itemData.support" class="icon" src="../../../../../static/components/dianzan_set.png"
+./pages/index/service/modules/intraCityDetail/intraCityDetail.vue:					<image v-else class="icon" src="../../../../../static/components/dianzan.png" mode=""></image>
+./pages/index/service/modules/intraCityDetail/intraCityDetail.vue:					<image v-if="itemData.star" class="icon" src="../../../../../static/components/shoucang_set.png"
+./pages/index/service/modules/intraCityDetail/intraCityDetail.vue:					<image v-else class="icon" src="../../../../../static/components/shoucang.png" mode=""></image>
+./pages/index/service/modules/intraCityDetail/intraCityDetail.vue:					<image class="icon" src="../../../../../static/components/pinglun.png" mode=""></image>
+./pages/index/service/modules/lookForPeoplePublish/lookForPeoplePublish.vue:					<image class="dingwei" src="../../../../../static/home/dingwei.png" mode=""></image>
+./pages/index/service/modules/lookForPeoplePublish/lookForPeoplePublish.vue:					<!-- <image class="tiaozhuan" src="../../../../../static/unused/tiaozhuan.png" mode=""></image> -->
+./pages/index/service/modules/intraCityPublish/intraCityPublish.vue:					<image class="dingwei" src="../../../../../static/home/dingwei.png" mode=""></image>
+./pages/index/service/modules/intraCityPublish/intraCityPublish.vue:					<!-- <image class="tiaozhuan" src="../../../../../static/unused/tiaozhuan.png" mode=""></image> -->

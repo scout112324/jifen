@@ -1,0 +1,139 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/unused/index",
+    "pages/message/index",
+    "pages/user/index"
+  ],
+  "subPackages": [
+    {
+      "root": "subpkg_service",
+      "pages": [
+        "service",
+        "modules/serviceDetail/serviceDetail",
+        "community",
+        "partTime",
+        "modules/partTimePublish/partTimePublish",
+        "modules/partTimeDetail/partTimeDetail",
+        "houseTransfer",
+        "modules/houseTransferDetail/houseTransferDetail",
+        "modules/houseTransferPublish/houseTransferPublish",
+        "lookForPeople",
+        "modules/lookForPeopleDetail/lookForPeopleDetail",
+        "modules/lookForPeoplePublish/lookForPeoplePublish",
+        "intraCityActivity",
+        "modules/intraCityDetail/intraCityDetail",
+        "modules/intraCityPublish/intraCityPublish",
+        "largeShipmentClearance",
+        "modules/largeShipmentDetail/largeShipmentDetail",
+        "modules/largeShipmentPublish/largeShipmentPublish",
+        "notice/notice"
+      ]
+    },
+    {
+      "root": "subpkg_unused",
+      "pages": [
+        "free",
+        "detailUnused/detail",
+        "addUnused/addUnused",
+        "payDetail",
+        "address"
+      ]
+    },
+    {
+      "root": "subpkg_message",
+      "pages": [
+        "detailMessage/detail"
+      ]
+    },
+    {
+      "root": "subpkg_user",
+      "pages": [
+        "collection/collection",
+        "upvote/upvote",
+        "message/message",
+        "activity/activity",
+        "publish/publish",
+        "trading/trading",
+        "feedback/feedback",
+        "chat/chat"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8",
+    "onReachBottomDistance": 50
+  },
+  "tabBar": {
+    "color": "#232624",
+    "selectedColor": "#232624",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "fontSize": "20rpx",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/shouye.png",
+        "selectedIconPath": "static/tabbar/shouye_set.png"
+      },
+      {
+        "pagePath": "pages/unused/index",
+        "text": "闲置",
+        "iconPath": "static/tabbar/xianzhi.png",
+        "selectedIconPath": "static/tabbar/xianzhi_set.png"
+      },
+      {
+        "pagePath": "pages/message/index",
+        "text": "资讯",
+        "iconPath": "static/tabbar/zixun.png",
+        "selectedIconPath": "static/tabbar/zixun_set.png"
+      },
+      {
+        "pagePath": "pages/user/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/wode.png",
+        "selectedIconPath": "static/tabbar/wode_set.png"
+      }
+    ]
+  },
+  "preloadRule": {
+    "pages/index/index": {
+      "network": "wifi",
+      "packages": [
+        "subpkg_service"
+      ]
+    },
+    "pages/unused/index": {
+      "network": "wifi",
+      "packages": [
+        "subpkg_unused"
+      ]
+    },
+    "pages/message/index": {
+      "network": "wifi",
+      "packages": [
+        "subpkg_message"
+      ]
+    },
+    "pages/user/index": {
+      "network": "wifi",
+      "packages": [
+        "subpkg_user"
+      ]
+    }
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的效果展示"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation",
+    "chooseLocation"
+  ],
+  "usingComponents": {}
+}

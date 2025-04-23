@@ -1,0 +1,90 @@
+@charset "UTF-8";
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* uni.scss */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.children.data-v-7691d613 {
+  margin: 30rpx;
+}
+.children .user-info.data-v-7691d613 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.children .user-info .avatar.data-v-7691d613 {
+  width: 58rpx;
+  height: 58rpx;
+  border-radius: 29rpx;
+  margin-right: 14rpx;
+}
+.children .user-info .name.data-v-7691d613 {
+  font-size: 26rpx;
+  font-family: PingFangSC-Medium, PingFang SC;
+  font-weight: 500;
+  color: #949494;
+  line-height: 37rpx;
+}
+.children .user-info .name .address.data-v-7691d613 {
+  font-size: 26rpx;
+  font-family: PingFangSC-Regular, PingFang SC;
+  font-weight: 400;
+  color: #949494;
+  line-height: 37rpx;
+}
+.children .user-info .name .address.seller.data-v-7691d613 {
+  font-size: 22rpx;
+  background-color: #F6F6F6;
+}
+.children .user-info .name .tiaozhuan.data-v-7691d613 {
+  width: 10rpx;
+  height: 17rpx;
+  margin: 0 10rpx;
+}
+.children .content.data-v-7691d613 {
+  margin-left: 72rpx;
+  font-size: 26rpx;
+  font-family: PingFangSC-Regular, PingFang SC;
+  font-weight: 400;
+  color: #232624;
+  line-height: 37rpx;
+}
+.children .btn.data-v-7691d613 {
+  margin-left: 72rpx;
+  font-family: Source Han Sans SC VF;
+  font-size: 20rpx;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.children .btn .time.data-v-7691d613 {
+  color: rgba(147, 153, 163, 0.6);
+}
+.children .btn .record.data-v-7691d613 {
+  color: #FFBD3C;
+  margin-left: 20rpx;
+}

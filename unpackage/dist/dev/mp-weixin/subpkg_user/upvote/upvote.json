@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "点赞列表",
+  "enablePullDownRefresh": true,
+  "navigationBarBackgroundColor": "#FBE64D",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "tab": "/components/tab",
+    "user-item": "/components/user_item"
+  }
+}
