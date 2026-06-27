@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>政策自测后台</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; background: #f6f4ef; color: #151515; }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 28px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+    h1 { margin: 0; font-size: 26px; }
+    .sub { margin-top: 6px; color: #787068; font-size: 14px; }
+    .card { background: #fffefa; border: 1px solid #e4dfd6; border-radius: 8px; padding: 18px; box-shadow: 0 12px 30px rgba(28, 25, 20, 0.04); }
+    .login { max-width: 380px; margin: 12vh auto; }
+    input, select, button { height: 36px; border-radius: 6px; border: 1px solid #d7d0c5; padding: 0 10px; font-size: 14px; background: #fff; }
+    input, select { width: 100%; }
+    button { cursor: pointer; background: #11110f; color: #fffefa; border-color: #11110f; }
+    button.secondary { background: #fffefa; color: #11110f; border-color: #d7d0c5; }
+    .form-row { display: grid; gap: 10px; margin-top: 12px; }
+    .metrics { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 16px; }
+    .metric { padding: 16px; }
+    .metric-num { font-size: 28px; font-weight: 800; }
+    .metric-label { margin-top: 4px; color: #787068; font-size: 13px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tabs button { background: #fffefa; color: #11110f; border-color: #d7d0c5; }
+    .tabs button.active { background: #11110f; color: #fffefa; border-color: #11110f; }
+    .toolbar { display: grid; grid-template-columns: 1fr 160px 120px; gap: 10px; margin-bottom: 14px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 10px 8px; border-bottom: 1px solid #eee8dd; vertical-align: top; text-align: left; }
+    th { color: #6f6961; font-weight: 700; background: #faf7f0; }
+    td pre { max-width: 360px; max-height: 120px; overflow: auto; margin: 0; white-space: pre-wrap; }
+    .muted { color: #8b847a; }
+    .hidden { display: none; }
+    .row-actions { display: flex; gap: 6px; align-items: center; }
+    .row-actions input { width: 80px; }
+    .toast { position: fixed; right: 22px; bottom: 22px; background: #11110f; color: #fffefa; padding: 10px 14px; border-radius: 8px; opacity: 0; transform: translateY(10px); transition: .2s; }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    @media (max-width: 900px) {
+      .metrics { grid-template-columns: repeat(2, 1fr); }
+      .toolbar { grid-template-columns: 1fr; }
+      .shell { padding: 16px; }
+      table { min-width: 900px; }
+      .table-wrap { overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div id="login" class="login card">
+    <h1>政策自测后台</h1>
+    <div class="sub">查看表单、分享、支付和测试记录</div>
+    <div class="form-row">
+      <input id="username" placeholder="账号" value="admin">
+      <input id="password" placeholder="密码" type="password" value="admin123">
+      <button onclick="login()">登录</button>
+    </div>
+  </div>
+
+  <div id="app" class="shell hidden">
+    <div class="topbar">
+      <div>
+        <h1>政策自测后台</h1>
+        <div class="sub">数据来自本地服务，生产环境可换成 MySQL 存储</div>
+      </div>
+      <button class="secondary" onclick="logout()">退出</button>
+    </div>
+
+    <div class="metrics">
+      <div class="card metric"><div class="metric-num" id="users">0</div><div class="metric-label">总用户</div></div>
+      <div class="card metric"><div class="metric-num" id="testsToday">0</div><div class="metric-label">今日测试</div></div>
+      <div class="card metric"><div class="metric-num" id="formsToday">0</div><div class="metric-label">今日表单</div></div>
+      <div class="card metric"><div class="metric-num" id="sharesToday">0</div><div class="metric-label">今日分享</div></div>
+      <div class="card metric"><div class="metric-num" id="paidToday">0</div><div class="metric-label">今日支付</div></div>
+    </div>
+
+    <div class="tabs">
+      <button data-tab="forms" class="active" onclick="switchTab('forms')">表单记录</button>
+      <button data-tab="test-records" onclick="switchTab('test-records')">测试记录</button>
+      <button data-tab="share-records" onclick="switchTab('share-records')">分享记录</button>
+      <button data-tab="payment-orders" onclick="switchTab('payment-orders')">支付记录</button>
+      <button data-tab="users" onclick="switchTab('users')">用户次数</button>
+    </div>
+
+    <div class="card">
+      <div class="toolbar">
+        <input id="keyword" placeholder="搜索手机号、微信号、openid、备注等">
+        <select id="filter">
+          <option value="">全部状态</option>
+        </select>
+        <button onclick="loadCurrent()">查询</button>
+      </div>
+      <div class="row-actions" style="margin-bottom: 12px;">
+        <button class="secondary" onclick="exportForms()">导出表单</button>
+        <button class="secondary" onclick="refreshAll()">刷新</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead id="thead"></thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+
+  <script>
+    let token = localStorage.getItem('admin_token') || '';
+    let currentTab = 'forms';
+    const statusOptions = {
+      forms: [['', '全部状态'], ['new', '新线索'], ['contacted', '已联系'], ['tracking', '跟进中'], ['done', '已完成'], ['lost', '无效/丢单']],
+      'payment-orders': [['', '全部状态'], ['pending', '待支付'], ['paid', '已支付']],
+      users: [['', '全部用户']],
+      'test-records': [['', '全部测试']],
+      'share-records': [['', '全部分享']]
+    };
+
+    function showToast(text) {
+      const el = document.getElementById('toast');
+      el.textContent = text;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 1800);
+    }
+
+    async function api(path, options = {}) {
+      const res = await fetch(path, {
+        method: options.method || 'GET',
+        headers: { 'content-type': 'application/json', Authorization: `Bearer ${token}` },
+        body: options.body ? JSON.stringify(options.body) : undefined
+      });
+      const data = await res.json();
+      if (!res.ok || data.code === 401 || data.success === false) {
+        throw new Error(data.message || '请求失败');
+      }
+      return data.data;
+    }
+
+    async function login() {
+      try {
+        const data = await api('/api/admin/login', {
+          method: 'POST',
+          body: {
+            username: document.getElementById('username').value,
+            password: document.getElementById('password').value
+          }
+        });
+        token = data.token;
+        localStorage.setItem('admin_token', token);
+        await refreshAll();
+      } catch (error) {
+        showToast(error.message);
+      }
+    }
+
+    function logout() {
+      localStorage.removeItem('admin_token');
+      token = '';
+      document.getElementById('login').classList.remove('hidden');
+      document.getElementById('app').classList.add('hidden');
+    }
+
+    async function refreshAll() {
+      if (!token) return;
+      document.getElementById('login').classList.add('hidden');
+      document.getElementById('app').classList.remove('hidden');
+      const dashboard = await api('/api/admin/dashboard');
+      Object.keys(dashboard).forEach(key => {
+        const element = document.getElementById(key);
+        if (element) {
+          element.textContent = dashboard[key];
+        }
+      });
+      await loadCurrent();
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      document.querySelectorAll('.tabs button').forEach(btn => btn.classList.toggle('active', btn.dataset.tab === tab));
+      const filter = document.getElementById('filter');
+      filter.innerHTML = statusOptions[tab].map(item => `<option value="${item[0]}">${item[1]}</option>`).join('');
+      loadCurrent();
+    }
+
+    function queryString() {
+      const keyword = encodeURIComponent(document.getElementById('keyword').value.trim());
+      const filter = encodeURIComponent(document.getElementById('filter').value);
+      const key = currentTab === 'forms' ? 'followStatus' : currentTab === 'payment-orders' ? 'payStatus' : 'filter';
+      return `?keyword=${keyword}&${key}=${filter}`;
+    }
+
+    async function loadCurrent() {
+      try {
+        const data = await api(`/api/admin/${currentTab}${queryString()}`);
+        renderTable(data || []);
+      } catch (error) {
+        showToast(error.message);
+      }
+    }
+
+    function columns() {
+      if (currentTab === 'forms') return ['createdAt', 'consultTitle', 'consultType', 'sourcePage', 'testType', 'resultStatus', 'name', 'phone', 'wechatId', 'city', 'salesOwner', 'intentionLevel', 'latestContactAt', 'nextFollowUpAt', 'remark', 'followRemark', 'followStatus', 'openid', 'action'];
+      if (currentTab === 'test-records') return ['createdAt', 'openid', 'testTitle', 'score', 'statusText', 'beforeCount', 'afterCount', 'answers', 'result'];
+      if (currentTab === 'share-records') return ['createdAt', 'openid', 'shareScene', 'rewarded', 'rewardCount', 'rejectReason', 'shareTicket'];
+      if (currentTab === 'payment-orders') return ['createdAt', 'paidAt', 'openid', 'outTradeNo', 'amount', 'buyCount', 'payStatus'];
+      return ['openid', 'remainingCount', 'usedCount', 'shareCount', 'paidCount', 'lastLoginAt', 'action'];
+    }
+
+    function label(key) {
+      return {
+        createdAt: '创建时间', paidAt: '支付时间', name: '姓名', phone: '手机号', wechatId: '微信号',
+        consultTitle: '咨询入口', consultType: '咨询类型', sourcePage: '来源页面', resultStatus: '结果',
+        testType: '测试类型', remark: '备注', followStatus: '跟进状态', openid: 'openid', action: '操作',
+        city: '城市', salesOwner: '销售归属', intentionLevel: '意向等级', latestContactAt: '最近联系时间',
+        nextFollowUpAt: '下次跟进时间', followRemark: '跟进备注',
+        testTitle: '测试标题', score: '分数', statusText: '结果', beforeCount: '扣前', afterCount: '扣后',
+        answers: '答案', result: '结果JSON', shareScene: '分享场景', rewarded: '已奖励', rewardCount: '奖励次数',
+        rejectReason: '拒绝原因', shareTicket: 'shareTicket', outTradeNo: '订单号', amount: '金额(分)',
+        buyCount: '购买次数', payStatus: '支付状态', remainingCount: '剩余次数', usedCount: '已用',
+        shareCount: '分享获得', paidCount: '支付获得', lastLoginAt: '最近登录'
+      }[key] || key;
+    }
+
+    function cell(row, key) {
+      if (key === 'action' && currentTab === 'forms') {
+        return `<div class="row-actions" style="display:grid;grid-template-columns:120px 120px 120px;gap:6px;min-width:380px;">
+          <select id="followStatus-${row.id}">
+          <option value="new" ${row.followStatus === 'new' ? 'selected' : ''}>新线索</option>
+          <option value="contacted" ${row.followStatus === 'contacted' ? 'selected' : ''}>已联系</option>
+          <option value="tracking" ${row.followStatus === 'tracking' ? 'selected' : ''}>跟进中</option>
+          <option value="done" ${row.followStatus === 'done' ? 'selected' : ''}>已完成</option>
+          <option value="lost" ${row.followStatus === 'lost' ? 'selected' : ''}>无效/丢单</option>
+        </select>
+        <select id="intentionLevel-${row.id}">
+          <option value="high" ${row.intentionLevel === 'high' ? 'selected' : ''}>高意向</option>
+          <option value="normal" ${(!row.intentionLevel || row.intentionLevel === 'normal') ? 'selected' : ''}>普通</option>
+          <option value="low" ${row.intentionLevel === 'low' ? 'selected' : ''}>低意向</option>
+        </select>
+        <input id="salesOwner-${row.id}" placeholder="销售姓名" value="${escapeHtml(row.salesOwner || '')}">
+        <input id="latestContactAt-${row.id}" type="datetime-local" value="${formatDateTimeLocal(row.latestContactAt)}">
+        <input id="nextFollowUpAt-${row.id}" type="datetime-local" value="${formatDateTimeLocal(row.nextFollowUpAt)}">
+        <button onclick="updateLead(${row.id})">保存</button>
+        <input id="followRemark-${row.id}" placeholder="跟进备注" value="${escapeHtml(row.followRemark || '')}" style="grid-column:1 / span 3;">
+        </div>`;
+      }
+      if (key === 'action' && currentTab === 'users') {
+        return `<div class="row-actions"><input type="number" value="${row.remainingCount}" min="0" id="quota-${row.id}"><button onclick="updateQuota(${row.id})">保存</button></div>`;
+      }
+      const value = row[key];
+      if (typeof value === 'object') return `<pre>${escapeHtml(JSON.stringify(value, null, 2))}</pre>`;
+      return escapeHtml(value === undefined || value === null || value === '' ? '-' : value);
+    }
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+    }
+
+    function renderTable(rows) {
+      const cols = columns();
+      document.getElementById('thead').innerHTML = `<tr>${cols.map(key => `<th>${label(key)}</th>`).join('')}</tr>`;
+      document.getElementById('tbody').innerHTML = rows.length
+        ? rows.map(row => `<tr>${cols.map(key => `<td>${cell(row, key)}</td>`).join('')}</tr>`).join('')
+        : `<tr><td colspan="${cols.length}" class="muted">暂无数据</td></tr>`;
+    }
+
+    async function updateFormStatus(id, followStatus) {
+      await api(`/api/admin/forms/${id}/follow-status`, { method: 'PATCH', body: { followStatus } });
+      showToast('已更新');
+    }
+
+    function formatDateTimeLocal(value) {
+      if (!value) return '';
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return '';
+      const offset = date.getTimezoneOffset();
+      const local = new Date(date.getTime() - offset * 60 * 1000);
+      return local.toISOString().slice(0, 16);
+    }
+
+    async function updateLead(id) {
+      const followStatus = document.getElementById(`followStatus-${id}`).value;
+      const intentionLevel = document.getElementById(`intentionLevel-${id}`).value;
+      const salesOwner = document.getElementById(`salesOwner-${id}`).value.trim();
+      const latestContactAt = document.getElementById(`latestContactAt-${id}`).value;
+      const nextFollowUpAt = document.getElementById(`nextFollowUpAt-${id}`).value;
+      const followRemark = document.getElementById(`followRemark-${id}`).value.trim();
+      await api(`/api/admin/forms/${id}`, {
+        method: 'PATCH',
+        body: { followStatus, intentionLevel, salesOwner, latestContactAt, nextFollowUpAt, followRemark }
+      });
+      showToast('线索已保存');
+      loadCurrent();
+    }
+
+    async function updateQuota(id) {
+      const remainingCount = Number(document.getElementById(`quota-${id}`).value || 0);
+      await api(`/api/admin/users/${id}/quota`, { method: 'PATCH', body: { remainingCount } });
+      showToast('次数已保存');
+      loadCurrent();
+    }
+
+    async function exportForms() {
+      const res = await fetch(`/api/admin/forms/export${queryString()}`, {
+        headers: { Authorization: `Bearer ${token}` }
+      });
+      const blob = await res.blob();
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'lead-forms.csv';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    if (token) refreshAll().catch(() => logout());
+  </script>
+</body>
+</html>

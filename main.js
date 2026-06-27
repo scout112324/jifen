@@ -1,11 +1,8 @@
 import App from './App'
-import store from './store' 
 
 // #ifndef VUE3
 import Vue from 'vue'
 
-import uView from '@/uni_modules/uview-ui'
-Vue.use(uView)
 
 Vue.config.productionTip = false
 App.mpType = 'app'
@@ -28,20 +25,24 @@ try {
       }
       return new Promise((resolve, reject) => {
         res.then((res) => {
+          if (!Array.isArray(res)) {
+            resolve(res);
+            return;
+          }
+
           if (res[0]) {
             reject(res[0]);
           } else {
             resolve(res[1]);
           }
-        });
+        }).catch(reject);
       });
     },
   });
 } catch (error) { }
 
 const app = new Vue({
-  ...App,
-  store
+  ...App
 })
 app.$mount()
 // #endif

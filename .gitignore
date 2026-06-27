@@ -1,1 +1,11 @@
- 
+admin-server/data/store.json
+admin-server/.env
+admin-server/secrets/
+_old_idle_removed/
+unpackage/
+.DS_Store
+generated_video/
+__pycache__/
+*.log
+*.tmp
+*~

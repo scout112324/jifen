@@ -1,0 +1,14 @@
+{
+  "name": "policy-mini-admin-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "configure:payment": "node configure-production.js",
+    "migrate:legacy-v2": "node migrate-legacy-v2.js",
+    "smoke-test": "node smoke-test.js",
+    "test:quota-flow": "node quota-flow-test.js",
+    "test:payment-notify": "node payment-notify-test.js",
+    "test:payment-v2": "node payment-v2-test.js"
+  }
+}

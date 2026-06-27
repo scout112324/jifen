@@ -6,8 +6,8 @@
   },
   "setting": {
     "urlCheck": false,
-    "es6": false,
-    "postcss": false,
+    "es6": true,
+    "postcss": true,
     "minified": true,
     "newFeature": true,
     "bigPackageSizeSupport": true,
@@ -20,7 +20,7 @@
   "compileType": "miniprogram",
   "libVersion": "3.8.0",
   "appid": "wxc1249a69a977e112",
-  "projectname": "testuniapp",
+  "projectname": "随申测积分",
   "condition": {},
   "editorSetting": {
     "tabIndent": "insertSpaces",
